@@ -24,6 +24,8 @@ jobs:
       # Configures (and enables, if permitted) Pages with "GitHub Actions" as
       # the source, so the first run can set things up automatically.
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/setup-node@v4
         with:
           node-version: 22
