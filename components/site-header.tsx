@@ -1,5 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
+// Static import so the asset URL is resolved with the correct basePath
+// (needed for the GitHub Pages subpath deployment).
+import hsaLogo from "@/public/hsa-logo.png";
 
 export function SiteHeader() {
   return (
@@ -13,10 +16,8 @@ export function SiteHeader() {
             aria-label="HSA Ecosystem Map — home"
           >
             <Image
-              src="/hsa-logo.png"
+              src={hsaLogo}
               alt="Health Sciences Authority"
-              width={132}
-              height={51}
               priority
               className="h-8 w-auto"
             />
